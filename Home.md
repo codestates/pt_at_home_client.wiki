@@ -1,4 +1,4 @@
-![배너](https://user-images.githubusercontent.com/66928718/107327203-16ac0680-6af0-11eb-8a52-44235cfdbfb9.png)
+![배너](https://user-images.githubusercontent.com/66928718/107328791-99ce5c00-6af2-11eb-99da-bd91bf93e839.png)
 <br><br>
 평소에 운동을 좋아하지만 코로나로 인한 집콕생활로 인해 헬스장을 갈 수 없는 당신,<br><br>
 매일 긴 시간동안 의자에 앉아서 일만 하는 당신,<br><br>
