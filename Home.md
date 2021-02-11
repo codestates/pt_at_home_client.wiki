@@ -1,4 +1,3 @@
-<br><br>
 ![배너](https://user-images.githubusercontent.com/66928718/107609446-4854d700-6c82-11eb-9034-7f4b48b52265.png)
 <br><br>
 평소에 운동을 좋아하지만 코로나로 인한 집콕생활로 인해 헬스장을 갈 수 없는 당신,<br><br>
