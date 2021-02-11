@@ -1,4 +1,4 @@
 DB Schema<br>
-[DB Diagram Link](https://dbdiagram.io/d/5ffbe41680d742080a35c03c)
+[DB Diagram Link](https://dbdiagram.io/d/600ea73580d742080a37b99d)
 
 ![DB Schema](https://ifh.cc/g/cSfZRo.png)
