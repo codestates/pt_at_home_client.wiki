@@ -16,7 +16,7 @@ UI/UX Design<br>
 ## Create Routine Page
 ![Create Routine Page](https://user-images.githubusercontent.com/66337488/104396540-770b5080-5510-11eb-9ff4-41075fe4f665.png)
 
-## Workout Page
+## Run Routine Page
 ![Workout Page](https://user-images.githubusercontent.com/66337488/104396539-770b5080-5510-11eb-8c34-6a7fe7aad07d.png)
 
 ## My Routine Page
