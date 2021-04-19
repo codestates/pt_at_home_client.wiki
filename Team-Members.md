@@ -87,7 +87,7 @@
       * sequelize 구성 및 작성
   2. API 구현
       1. User
-         * 토큰 인증 구현
+         * 토큰 인증 구현 - Token에 유저의 정보를 담아 거의 모든 서비스에 Token에 담겨있는 유저정보 활용하도록 구현
          * 로그인 - DB에 담겨있는 유저 Email과 Password 확인 후 AccessToken과 RefreshToken 발급
          * 로그아웃 - Token과 DB에 담겨있는 유저 정보 매칭 후 AccessToken과 RefreshToken 초기화
          * 회원정보 - 유저정보 일치 확인 후 회원정보 수정(비밀번호는 bcrypt를 사용하여 암호화)
