@@ -86,10 +86,15 @@
       * dotenv를 이용한 환경 변수 설정
       * sequelize 구성 및 작성
   2. API 구현
-      * 토큰 인증 구현
-      * 로그인, 로그아웃, 회원정보 수정 구현
-      * 구글 소셜 로그인 구현
-      * 운동 저장 및 삭제 구현
+      1. User
+         * 토큰 인증 구현
+         * 로그인 - DB에 담겨있는 유저 Email과 Password 확인 후 AccessToken과 RefreshToken 발급
+         * 로그아웃 - Token과 DB에 담겨있는 유저 정보 매칭 후 AccessToken과 RefreshToken 초기화
+         * 회원정보 - 유저정보 일치 확인 후 회원정보 수정(비밀번호는 bcrypt를 사용하여 암호화)
+         * oAuth - 구글 소셜 로그인 구현
+      2. Myroutine
+         * 운동 저장 - 유저가 선택한 운동 저장하는 기능
+         * 운동 삭제 - 유저가 선택한 운동 삭제하는 기능
   3. Design
       * 로고 디자인
       * 로그인 페이지 배너 디자인
